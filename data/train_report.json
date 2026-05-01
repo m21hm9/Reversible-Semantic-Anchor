@@ -1,0 +1,22 @@
+{
+  "checkpoint": "C:\\Users\\user\\Documents\\RSA\\checkpoints\\rsa_latest.pt",
+  "history": "C:\\Users\\user\\Documents\\RSA\\data\\train_history.jsonl",
+  "device": "cuda",
+  "backbone": "roberta-base",
+  "latent_dim": 256,
+  "max_seq_len": 128,
+  "batch_size": 16,
+  "epochs": 1,
+  "lr": 0.0003,
+  "weight_decay": 0.01,
+  "max_batches_per_epoch": 200,
+  "beta_cosine": 0.25,
+  "final_step_metrics": {
+    "epoch": 1.0,
+    "step": 200.0,
+    "loss_total": 0.06971535831689835,
+    "loss_mse": 0.04477829486131668,
+    "loss_cosine": 0.09974825382232666,
+    "cosine_recon_target": 0.9002517461776733
+  }
+}

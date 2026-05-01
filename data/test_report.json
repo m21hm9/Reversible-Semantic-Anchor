@@ -1,0 +1,17 @@
+{
+  "checkpoint": "C:\\Users\\user\\Documents\\RSA\\checkpoints\\rsa_latest.pt",
+  "paws_csv": "C:\\Users\\user\\Documents\\RSA\\data\\PAWS (Paraphrase Word Scrambling).csv",
+  "pairs_used": 2000.0,
+  "mean_drift": 1.350066065788269e-05,
+  "metrics": {
+    "precision": 0.4445,
+    "recall": 1.0,
+    "support": 889.0,
+    "tp": 889.0,
+    "fp": 1111.0,
+    "fn": 0.0,
+    "drift_threshold": 0.01,
+    "f1": 0.6154378677743163,
+    "threshold": 0.01
+  }
+}

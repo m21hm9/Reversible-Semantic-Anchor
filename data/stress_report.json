@@ -1,0 +1,11 @@
+{
+  "checkpoint": "C:\\Users\\user\\Documents\\RSA\\checkpoints\\rsa_latest.pt",
+  "metrics": {
+    "stress_samples": 200.0,
+    "stress_success_threshold": 0.7,
+    "stress_success_rate": 1.0,
+    "stress_mean_cosine": 0.9957154557108879,
+    "stress_min_cosine": 0.9944152235984802,
+    "stress_max_cosine": 0.9967160224914551
+  }
+}

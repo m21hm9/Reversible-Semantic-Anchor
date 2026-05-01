@@ -1,0 +1,62 @@
+project:
+  name: "Reversible Semantic Anchor"
+  seed: 42
+  device: "auto"
+
+agents:
+  agent_a_name: "Agent_A"
+  agent_b_name: "Agent_B"
+  transfer_pair:
+    source_model: "gpt-4"
+    target_model: "llama-3"
+
+model:
+  token_dim: 768
+  latent_dim: 256
+  output_dim: 768
+  max_seq_len: 128
+  vocab_size: 10000
+  encoder:
+    num_layers: 6
+    nhead: 8
+    dim_feedforward: 1024
+    dropout: 0.1
+  decoder:
+    dropout: 0.1
+
+training:
+  learning_rate: 0.0003
+  weight_decay: 0.00001
+  batch_size: 16
+  epochs: 120
+  grad_clip_norm: 1.0
+  optimizer: "adamw"
+
+loss:
+  alpha_mse: 1.0
+  beta_cosine: 1.5
+  gamma_drift: 0.5
+  delta_size_fairness: 0.5
+
+experiments:
+  sample_query: "Translate the user's technical requirements into a project plan."
+  noise_injection:
+    gaussian_noise_ratio: 0.05
+  bottleneck_analysis:
+    latent_sizes: [64, 128, 256, 512]
+    elbow_gain_threshold: 0.01
+  drift_heatmap:
+    handoffs: [5, 10, 20]
+
+evaluation:
+  bertscore:
+    enabled: true
+    lang: "en"
+    model_type: "microsoft/deberta-xlarge-mnli"
+  llm_judge:
+    enabled: true
+    model: "claude-3-5-sonnet"
+    score_range: [1, 10]
+  token_efficiency:
+    enabled: true
+    token_count_method: "whitespace"
