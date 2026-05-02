@@ -265,10 +265,10 @@ class RSALogic:
 
     def run_langgraph_agents(self, text: str) -> dict[str, Any]:
         """Optional bridge: create anchor, then pass it into LangGraph agents."""
-        from agents.graph import build_agent_graph
+        from nodes import build_graph
 
         anchor = self.create_anchor(text)
-        graph = build_agent_graph()
+        graph = build_graph()
 
         initial_state: dict[str, Any] = {
             "messages": [HumanMessage(content=text)],

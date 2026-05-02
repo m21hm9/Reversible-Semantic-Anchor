@@ -3,13 +3,6 @@ project:
   seed: 42
   device: "auto"
 
-agents:
-  agent_a_name: "Agent_A"
-  agent_b_name: "Agent_B"
-  transfer_pair:
-    source_model: "gpt-4"
-    target_model: "llama-3"
-
 model:
   token_dim: 768
   latent_dim: 256

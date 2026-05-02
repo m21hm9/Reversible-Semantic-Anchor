@@ -2,8 +2,8 @@ from __future__ import annotations
 
 import torch
 import torch.nn.functional as F
-from agents.graph import build_agent_graph
 from core.processor import RSALogic
+from nodes import build_graph
 from langchain_core.messages import AIMessage, HumanMessage
 from models.decoder import RSADecoder
 from models.encoder import RSAEncoder
@@ -32,7 +32,7 @@ def main() -> None:
     rsa_logic = RSALogic(encoder=encoder, decoder=decoder, latent_dim=256, token_dim=768)
 
     # 2) Initialize LangGraph workflow.
-    graph = build_agent_graph()
+    graph = build_graph()
 
     # 3) Build initial anchor from the input query (model side).
     initial_anchor = rsa_logic.create_anchor(SAMPLE_QUERY)  # (1, 256)
